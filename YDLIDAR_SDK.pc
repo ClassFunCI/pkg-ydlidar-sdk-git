@@ -1,0 +1,10 @@
+prefix=/usr
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include/ydlidar
+
+Name: YDLIDAR_SDK
+Description: 
+Version: 1.2.10
+Cflags: -I${includedir}/src -I${includedir}
+Libs: -L${libdir} -lpthread -lrt -lydlidar_sdk
