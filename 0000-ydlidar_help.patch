@@ -1,5 +1,5 @@
 diff --git a/core/common/ydlidar_help.h b/core/common/ydlidar_help.h
-index aafbdb9..b56c241 100644
+index 941b679..ff7a245 100644
 --- a/core/common/ydlidar_help.h
 +++ b/core/common/ydlidar_help.h
 @@ -93,8 +93,7 @@ namespace common {
@@ -12,3 +12,21 @@ index aafbdb9..b56c241 100644
  
  //调试
  inline void debug(char* fmt, ...)
+@@ -147,7 +146,7 @@ inline void debugh(const uint8_t *data, int size, const char* prefix=NULL)
+   PRINT_TIME
+   printf("[debug] ");
+   if (prefix)
+-      printf(prefix);
++      printf("%s", prefix);
+   for (int i=0; i<size; ++i)
+       printf("%02X", data[i]);
+   printf("\n");
+@@ -163,7 +162,7 @@ inline void infoh(const uint8_t *data, int size, const char* prefix=NULL)
+   PRINT_TIME
+   printf("[info] ");
+   if (prefix)
+-      printf(prefix);
++      printf("%s", prefix);
+   for (int i=0; i<size; ++i)
+       printf("%02X", data[i]);
+   printf("\n");

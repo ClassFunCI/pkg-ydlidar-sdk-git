@@ -1,10 +1,11 @@
 pkgbase = ydlidar-sdk-git
 	pkgdesc = Driver for receiving YD LiDAR data and more
-	pkgver = 1.2.7.r7.g1140e64
-	pkgrel = 1
+	pkgver = 1.2.7.r30.g9781c58
+	pkgrel = 2
 	url = https://github.com/YDLIDAR/YDLidar-SDK
 	arch = aarch64
 	arch = x86_64
+	arch = armv7h
 	license = MIT
 	makedepends = cmake
 	makedepends = git
@@ -13,9 +14,11 @@ pkgbase = ydlidar-sdk-git
 	replaces = ydlidar-sdk
 	source = git+https://gitea.classfun.cn:4443/mirrors/YDLidar-SDK.git
 	source = 0000-ydlidar_help.patch
+	source = 0001-cmake-fix.patch
 	source = YDLIDAR_SDK.pc
 	sha256sums = SKIP
-	sha256sums = d14fe6cf25a708a7c316ddf53a11704e87ed508acfa21c11e6d7feeba6641c14
+	sha256sums = 3963e254456ee5be9e94015827e8a5973a85bfa9af9196035247dc8674a63931
+	sha256sums = 5864f8e7050eeff34da57a7c6e5371cd017dad40421e3de69b7b21c0b4b73bb6
 	sha256sums = 162057b96470f61fd0ee944a1a586f72e8d42ddefab9722e971b729b6aecaa89
 
 pkgname = ydlidar-sdk-git
